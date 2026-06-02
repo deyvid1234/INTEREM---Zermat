@@ -1,0 +1,145 @@
+<?xml version="1.0"?>
+<!DOCTYPE pdf PUBLIC "-//big.faceless.org//report" "report-1.1.dtd">
+<pdf>
+  <head>
+    <macrolist>
+      <macro id="pgHeader">
+        <table width="100%" cellspacing="0" cellpadding="0"
+               style="width:100%; height:70mm; min-height:70mm; 
+               table-layout:fixed; border-collapse:collapse; margin:0;
+               background-image:url('${data.fondo_header}');
+               background-size:100% 100%; background-repeat:no-repeat; font-size:10pt;">
+          <tr><td>
+
+            <table width="100%" cellspacing="0" cellpadding="0" style="width:100%; table-layout:fixed; border-collapse:collapse; margin:0;">
+              <tr height="10mm" style="margin-top:5mm;">
+                <td width="40%" align="right" style="font-size:11pt; vertical-align:top;"><span style="font-weight:bold;"></span></td>
+                <td width="40%" align="right" style="font-size:11pt; vertical-align:top;"><span style="font-weight:bold;"></span></td>
+                <td width="20%" align="center" style="font-size:11pt; vertical-align:top;"> ${data.fechaImpresion} <br/> ${data.horaImpresion} </td>
+              </tr>
+              <tr height="10mm" style="margin-top:15mm;">
+                <td width="35%" align="right" style="font-size:11pt; vertical-align:top;"><span style="font-weight:bold;"></span></td>
+                <td width="30%" align="center" style="font-size:14pt; margin-left: -05mm; vertical-align:top;"><span style="font-weight:bold;"> ${data.embarque} </span></td>
+                <td width="35%" align="right" style="font-size:11pt; vertical-align:top;"><span style="font-weight:bold;"></span></td>
+              </tr>
+              <tr height="5mm" style="margin-top:7mm;">
+                <td width="30%" align="left" style="margin-left: 25mm; font-size:11pt; vertical-align:top;"> ${data.nombreTransportista} </td>
+                <td width="30%" align="left" style="margin-left: 25mm; font-size:11pt; vertical-align:top;"> ${data.responsable} <span style="font-weight:bold;"></span></td>
+                <td width="40%" align="center" style="font-size:11pt; vertical-align:top;"></td>
+              </tr>
+              <tr height="6mm" style="margin-top:1mm;">
+                <td width="30%" align="left" style="margin-left: 25mm; font-size:11pt; vertical-align:top;"> ${data.placa} </td>
+                <td width="30%" align="center" style="font-size:11pt; vertical-align:top;"></td>
+                <td width="40%" align="center" style="font-size:11pt; vertical-align:top;"> ${data.salida_fecha} </td>
+              </tr>
+              <tr height="6mm" style="margin-top:1mm;">
+                <td width="30%" align="left" style="margin-left: 35mm; font-size:11pt; vertical-align:top;"> ${data.tipoUnidad} </td>
+                <td width="30%" align="center" style="font-size:11pt; vertical-align:top;"></td>
+                <td width="40%" align="center" style="font-size:11pt; vertical-align:top;"></td>
+              </tr>
+              <tr height="5mm" style="margin-top:1mm;">
+                <td width="30%" align="left" style="margin-left: 25mm; font-size:11pt; vertical-align:top;"> ${data.chofer} </td>
+                <td width="30%" align="center" style="font-size:11pt; vertical-align:top;"></td>
+                <td width="40%" align="center" style="margin-top: -3mm; font-size:11pt; vertical-align:top;"> ${data.salida_hora} </td>
+              </tr>
+
+            </table>
+          </td></tr>
+        </table>
+      </macro>
+
+      <macro id="pgFooter">
+        <table width="100%" cellspacing="0" cellpadding="0" style="width:100%; height:40mm; min-height:40mm; table-layout:fixed; border-collapse:collapse; margin:0; font-size:10pt;">
+          <tr><td>
+            <table width="100%" cellspacing="0" cellpadding="0" style="width:100%; table-layout:fixed; border-collapse:collapse; margin:0;">
+
+            <tr height="5mm" style="margin-top:0mm;">
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:12pt; vertical-align:top;">Entrego:</td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:12pt; vertical-align:top;">Recibio:</td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:12pt; vertical-align:top;">Verifico:</td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+            </tr>
+
+            <tr height="5mm" style="margin-top:8mm;">
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:11pt; border-top: 1px solid #000; vertical-align:top;">Jefe de Embarques / Supervisor</td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:11pt; border-top: 1px solid #000; vertical-align:top;">Transportista</td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:11pt; border-top: 1px solid #000; vertical-align:top;">Vigilancia</td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+            </tr>
+
+            <tr height="5mm" style="margin-top:6mm;">
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:11pt; vertical-align:top;"></td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:11pt; vertical-align:top;"></td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="right" style="font-size:9pt; vertical-align:top;">FT01-PGOPE-03</td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+            </tr>
+
+            <tr height="5mm" style="margin-top:2mm;">
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:11pt; vertical-align:top;"></td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="center" style="font-size:11pt; vertical-align:top;"></td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+              <td width="30%" align="right" style="font-size:9pt; vertical-align:top;">Pag. <pagenumber/> de <totalpages/></td>
+              <td width="2%" align="center" style="font-size:12pt; vertical-align:top;"></td>
+            </tr>
+
+            </table>
+          </td></tr>
+        </table>
+      </macro>
+    </macrolist>
+
+    <style>
+      @page { size: Letter landscape; margin: 0mm 0mm 0mm 0mm; }
+      body { font-family: Helvetica, Arial, sans-serif; font-size: 9pt; color: #111; padding: 0; margin: 0; }
+      table { border-collapse: collapse; width: 100%; }
+      .sec { margin-top: 6pt; }
+      .sec-title { font-size: 10pt; font-weight: bold; padding: 4pt 6pt; background: #f1f5f9; border: 1pt solid #cbd5e1; }
+      .grid td { border: 1pt solid #cbd5e1; padding: 4pt 6pt; }
+      .lbl { font-weight: bold; background: #f8fafc; width: 22%; }
+      .val { width: 28%; }
+      .detail { table-layout: fixed; margin-top: 3pt; }
+      .detail th { border: 1pt solid #9ca3af; background: #eef2f7; padding: 3pt 4pt; text-align: left; font-weight: bold; font-size: 8pt; }
+      .detail td { border: 1pt solid #d1d5db; padding: 3pt 4pt; font-size: 8pt; }
+      .right { text-align: right; }
+    </style>
+  </head>
+    <body margin="0mm" padding="0mm" header="pgHeader" header-height="40mm" footer="pgFooter" footer-height="20mm">
+   
+    <table width="100%" style="font-size:8pt; page-break-inside: auto;">
+    <tr><td align="center">
+
+       <table width="94%" cellspacing="0" cellpadding="0" style="width:94%; margin-left: 20mm; page-break-inside: auto; table-layout:fixed; border-collapse:collapse; margin:0; font-size:9pt;">
+       <thead style="display: table-header-group;">
+         <tr style="border: 1pt solid #000; white-space: nowrap; height: 8mm; vertical-align: middle; page-break-inside: auto;">
+           <th width="7%"  align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; border-left: 1pt solid #000; ">Envio</th>
+           <th width="18%" align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Cliente</th>
+           <th width="8%"  align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Pedido</th>
+           <th width="8%"  align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Num <br/> Pallets</th>
+           <th width="8%"  align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Num <br/> Cajas</th>
+           <th width="8%"  align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Num <br/> Piezas</th>
+           <th width="9%"  align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Tipo</th>
+           <th width="12%" align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Poblacion</th>
+           <th width="7%"  align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Envio</th>
+           <th width="7%"  align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Peso</th>
+           <th width="8%"  align="center" style="text-align:center; vertical-align: middle; border-right: 1pt solid #000; ">Monto</th>
+         </tr>
+       </thead>
+       <tbody style="display: table-row-group;">
+          ${data.detailRowsHtml}
+       </tbody>
+       </table>
+    </td></tr></table>
+
+    </body>
+</pdf>
